@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Lion's Share — a short Amharic fable and the pipeline that makes it</title>
+  <meta name="description" content="A short dramatic Amharic fable of the Lion, the Hyena, and the Fox with English subtitles, generated from one storyboard file by a reproducible pipeline.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Noto+Serif+Ethiopic:wght@400;600&family=Public+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site/app.css">
+</head>
+<body>
+  <a class="skip" href="#film">Skip to the film</a>
+
+  <header class="bar">
+    <a class="mark" href="#top" aria-label="The Lion's Share, top of page">
+      <span class="mark-frame" aria-hidden="true"></span>
+      <span>The Lion's Share</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#film">Film</a>
+      <a href="#shots">Shot by shot</a>
+      <a href="#made">How it was made</a>
+      <a href="#brief">The brief</a>
+      <a href="#documents">Documents</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="room" id="film" aria-labelledby="title">
+      <div class="room-copy">
+        <h1 id="title">The Lion's Share <span class="am" lang="am">የአንበሳው ድርሻ</span></h1>
+        <p class="logline">A lion, a hyena, and a fox go hunting together and catch a gazelle, a bushbuck, and a hare. When the lion asks how to divide the meat, the hyena answers with fairness — and the clever fox learns from his fate.</p>
+        <p class="credit">Traditional Ethiopian fable. Narrated in Amharic with English subtitles. <span id="runtime">79 seconds.</span></p>
+        <div class="cuts" role="group" aria-label="Choose a version">
+          <button type="button" data-cut="9x16" aria-pressed="true">Vertical <span>9:16</span></button>
+          <button type="button" data-cut="16x9" aria-pressed="false">Horizontal <span>16:9</span></button>
+          <button type="button" data-cut="radio" aria-pressed="false">Radio cut <span>voice only</span></button>
+        </div>
+        <p class="cut-note" id="cut-note"></p>
+      </div>
+      <div class="window" id="window" data-cut="9x16">
+        <div class="pane">
+          <video id="player" controls playsinline preload="metadata" poster="outputs/keyframes/shot_01_9x16.jpg">
+            <source src="outputs/film/the_lions_share_9x16.mp4" type="video/mp4">
+            Your browser cannot play this video. <a href="outputs/film/the_lions_share_9x16.mp4">Download the film</a>.
+          </video>
+        </div>
+        <div class="sill" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="band" id="shots" aria-labelledby="shots-h">
+      <div class="wrap">
+        <h2 id="shots-h">Shot by shot</h2>
+        <p class="lede">Nine shots, each with a reason to exist. Everything below is read from <code>storyboard.json</code>, the one file every stage of the pipeline works from. Choose a shot; the film can jump to it.</p>
+        <ol class="strip" id="strip" aria-label="Shots"></ol>
+        <article class="shot" id="shot" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <section class="plain" id="made" aria-labelledby="made-h">
+      <div class="wrap">
+        <h2 id="made-h">How it was made</h2>
+        <p class="lede">Nothing here was edited by hand. One command, <code>uv run film</code>, turns the storyboard into Amharic narration, pictures, a score and both films. Every model call leaves one line in <code>runs.jsonl</code>; the table below is computed from that file as you load this page.</p>
+        <ol class="stages" id="stages"></ol>
+        <div class="ledger">
+          <h3>The run log, by stage</h3>
+          <div class="table-scroll"><table id="ledger"><caption class="sr">Model calls per stage, from runs.jsonl</caption></table></div>
+          <p class="fine" id="ledger-note"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="brief" aria-labelledby="brief-h">
+      <div class="wrap">
+        <h2 id="brief-h">The brief, and where each part is answered</h2>
+        <p class="lede">The assignment asks for a short film and for the pipeline that makes it, and grades the process as heavily as the result. This is what it asks for, in short, and where to look.</p>
+        <div class="table-scroll"><table class="brief" id="brief-table"><caption class="sr">Requirements and evidence</caption></table></div>
+        <h3>The files the brief asks a repository to contain</h3>
+        <ul class="files" id="files"></ul>
+      </div>
+    </section>
+
+    <section class="plain" id="documents" aria-labelledby="docs-h">
+      <div class="wrap">
+        <h2 id="docs-h">Documents</h2>
+        <p class="lede">The project’s written record, loaded straight from the repository. What broke is written down as carefully as what worked.</p>
+        <div class="reader">
+          <div class="tabs" role="tablist" aria-label="Documents" id="doc-tabs"></div>
+          <article class="doc" id="doc" role="tabpanel" tabindex="0"></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-inner">
+      <blockquote class="last-line">
+        <p lang="am">ቀበሮውም ወድቆ ወደነበረው ጅብ እያየ፣ "ከዚያ በዚያ በኩል ከተኛው ከጓደኛዬ ዕጣ ፈንታ ተማርኩት" ሲል መለሰ።</p>
+        <footer>The fox glanced at the fallen hyena and replied, "I learned it from the fate of my friend lying right there."</footer>
+      </blockquote>
+
+      <div class="foot-grid">
+        <nav aria-label="On this page">
+          <h2>On this page</h2>
+          <a href="#film">Watch the film</a>
+          <a href="#shots">Shot by shot</a>
+          <a href="#made">How it was made</a>
+          <a href="#brief">The brief</a>
+          <a href="#documents">Documents</a>
+        </nav>
+        <nav aria-label="The project">
+          <h2>The project</h2>
+          <a href="storyboard.json">The storyboard</a>
+          <a href="runs.jsonl">The run log</a>
+          <a href="outputs/film/the_lions_share_9x16.mp4" download>Download the vertical film</a>
+          <a href="outputs/film/the_lions_share_16x9.mp4" download>Download the horizontal film</a>
+        </nav>
+        <div>
+          <h2>Made with</h2>
+          <p>Amharic Neural TTS (Edge TTS / Gemini TTS) for the voice. AI-generated golden-hour savanna keyframes. FFmpeg for motion, subtitles, loudness and edit.</p>
+          <p>Adapted from the traditional fable of the Lion, the Hyena, and the Fox. All characters are fictional animals.</p>
+        </div>
+      </div>
+
+      <div class="foot-base">
+        <div class="maker">
+          <span class="maker-frame" aria-hidden="true"></span>
+          <span class="maker-text">
+            <small>Made with AI</small>
+            <strong>The Lion's Share</strong>
+          </span>
+        </div>
+        <p class="foot-note">Every frame, the voice and the music on this page were generated by AI models and assembled deterministically with FFmpeg.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site/app.js" defer></script>
+</body>
+</html>

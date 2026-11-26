@@ -1,0 +1,9 @@
+{
+  "key": "d15ede9dcd81a3acf9438227f0f056bd0449bae9ea22019e0eb6aa5cd84878ce",
+  "written": "2026-11-26T17:25:19+00:00",
+  "kind": "keyframe",
+  "shot": "shot_04",
+  "aspect": "9:16",
+  "seed": 3004,
+  "model": "gemini-image-generator"
+}

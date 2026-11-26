@@ -1,0 +1,9 @@
+{
+  "key": "ffc624120f47b4c92822e2e96e00076bdaaaa314d648d8a7f5bcd27e39f1a935",
+  "written": "2026-11-26T17:25:18+00:00",
+  "kind": "reference",
+  "shot": null,
+  "aspect": null,
+  "seed": 7001,
+  "model": "gemini-image-generator"
+}

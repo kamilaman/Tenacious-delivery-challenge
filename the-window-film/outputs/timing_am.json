@@ -1,0 +1,83 @@
+{
+  "fps": 24,
+  "tempo": 1.0,
+  "shots": [
+    {
+      "id": "shot_01",
+      "start": 0.0,
+      "duration": 5.125,
+      "narration_start": 0.35,
+      "narration_duration": 4.224,
+      "source_duration": 4.224
+    },
+    {
+      "id": "shot_02",
+      "start": 5.125,
+      "duration": 6.5,
+      "narration_start": 5.475,
+      "narration_duration": 5.592,
+      "source_duration": 5.592
+    },
+    {
+      "id": "shot_03",
+      "start": 11.625,
+      "duration": 6.208333333333333,
+      "narration_start": 11.975,
+      "narration_duration": 5.28,
+      "source_duration": 5.28
+    },
+    {
+      "id": "shot_04",
+      "start": 17.833333333333332,
+      "duration": 10.416666666666666,
+      "narration_start": 18.183333333333334,
+      "narration_duration": 9.504,
+      "source_duration": 9.504
+    },
+    {
+      "id": "shot_05",
+      "start": 28.25,
+      "duration": 7.333333333333333,
+      "narration_start": 28.6,
+      "narration_duration": 6.432,
+      "source_duration": 6.432
+    },
+    {
+      "id": "shot_06",
+      "start": 35.583333333333336,
+      "duration": 7.791666666666667,
+      "narration_start": 35.93333333333334,
+      "narration_duration": 6.864,
+      "source_duration": 6.864
+    },
+    {
+      "id": "shot_07",
+      "start": 43.375,
+      "duration": 11.416666666666666,
+      "narration_start": 43.725,
+      "narration_duration": 10.488,
+      "source_duration": 10.488
+    },
+    {
+      "id": "shot_08",
+      "start": 54.791666666666664,
+      "duration": 8.541666666666666,
+      "narration_start": 55.141666666666666,
+      "narration_duration": 7.632,
+      "source_duration": 7.632
+    },
+    {
+      "id": "shot_09",
+      "start": 63.333333333333336,
+      "duration": 8.583333333333334,
+      "narration_start": 63.68333333333334,
+      "narration_duration": 7.656,
+      "source_duration": 7.656
+    }
+  ],
+  "end_card": {
+    "start": 71.91666666666667,
+    "duration": 3.0
+  },
+  "total": 74.91666666666667
+}

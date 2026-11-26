@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.1",
+  "title": "The Lion's Share",
+  "slug": "the_lions_share",
+  "project_status": "final",
+  "story_note": "Traditional Ethiopian fable of a lion, a hyena, and a fox who hunt together and must divide their catch. All characters are fictional animals; no real person or organisation is depicted or voiced.",
+  "source_note": "Adapted from the classic Amharic fable of the Lion, the Hyena, and the Fox ('The Lion's Share').",
+  "audience": "Ethiopian families, students, and young adults watching on mobile or desktop, with English subtitles for wider sharing.",
+  "intent": "Deliver the dramatic tension, sudden turn, and sharp wit of the fable so the contrast between foolish pride and clever caution lands clearly.",
+  "narration_language": "am",
+  "subtitle_language": "en",
+  "narration_style": "One dramatic male Amharic storyteller with clear, expressive pacing. Quoted dialogue for the lion, hyena, and fox is delivered by the narrator.",
+  "narration_voice": {
+    "voice": "am-ET-AmehaNeural",
+    "style_instruction": "dramatic, commanding Amharic storytelling with clear pauses and expressive shifts for dialogue",
+    "tempo": 1.0
+  },
+  "visual_style": "Cinematic African savanna wildlife realism at golden hour: sun-baked acacia grasslands, warm amber dust, dramatic shadows, expressive realistic animals, shallow depth of field.",
+  "style_block": "Cinematic wildlife photography, Ethiopian savanna at golden hour, warm amber sunlight and deep dramatic shadows, ultra-detailed fur and natural textures, 35mm film lens, shallow depth of field, no text, no logos, no watermark.",
+  "characters": [
+    {
+      "id": "lion",
+      "name": "The Lion",
+      "noun": "massive male African lion with a dark mahogany mane",
+      "description": "Imposing adult male African lion, broad scarred muzzle, piercing amber eyes, heavy dark mahogany-brown and black mane catching the golden-hour light, regal and intimidating presence.",
+      "wardrobe": "Thick dark mahogany mane and muscular golden-tawny coat dusted with savanna earth.",
+      "reference_asset": "outputs/references/lion_c1.jpg"
+    },
+    {
+      "id": "hyena",
+      "name": "The Hyena",
+      "noun": "spotted hyena with coarse tawny-grey spotted fur",
+      "description": "Adult spotted hyena, sloped muscular shoulders, thick neck, coarse sandy-grey fur with dark brown spots, rounded ears, earnest and unaware expression.",
+      "wardrobe": "Coarse sandy-grey spotted coat with a dark dorsal crest.",
+      "reference_asset": "outputs/references/hyena_c1.jpg"
+    },
+    {
+      "id": "fox",
+      "name": "The Fox",
+      "noun": "slender Ethiopian fox with a russet-ochre coat",
+      "description": "Slender clever Ethiopian fox with warm russet-ochre fur, pale cream throat, sharp watchful dark eyes, tall pointed ears, and a dark-tipped bushy tail.",
+      "wardrobe": "Sleek russet-ochre coat with pale cream chest and dark-tipped bushy tail.",
+      "reference_asset": "outputs/references/fox_c1.jpg"
+    }
+  ],
+  "formats": [
+    {
+      "aspect_ratio": "9:16",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "aspect_ratio": "16:9",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "music": {
+    "status": "placeholder",
+    "caption": "Cinematic African savanna tension score with deep warm strings, subtle krar-like plucked undertones and soft low frame drum pulses, dramatic and atmospheric, instrumental, no vocals.",
+    "tempo_bpm": 76,
+    "key": "D minor",
+    "candidates": [],
+    "chosen": null,
+    "mix_direction": "Keep the score low under the Amharic narration; let tension rise before the lion strikes and resolve quietly on the fox's final reply.",
+    "cues": [
+      {
+        "at_shot": "shot_01",
+        "direction": "Low warm strings enter over savanna ambience as the three predators set out."
+      },
+      {
+        "at_shot": "shot_03",
+        "direction": "Music tightens into a suspenseful pulse when the lion asks how to divide the meat."
+      },
+      {
+        "at_shot": "shot_05",
+        "direction": "Sharp dramatic accent as the lion strikes the hyena down."
+      },
+      {
+        "at_shot": "shot_07",
+        "direction": "Cautious, sly plucked motif as the clever fox bows low."
+      },
+      {
+        "at_shot": "shot_09",
+        "direction": "Final ironic chord resolves cleanly into the end card."
+      }
+    ]
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "duration_seconds": 6,
+      "characters": [
+        "lion",
+        "hyena",
+        "fox"
+      ],
+      "reason": "Introduce the unlikely hunting trio on the Ethiopian savanna.",
+      "narration": {
+        "text": "አንድ ጊዜ አንበሳ፣ ጅብ እና ቀበሮ አብረው ለአደን ወጡ።",
+        "lang": "am",
+        "source_en": "Once, a lion, a hyena, and a fox went hunting together.",
+        "subtitle_en": "Once, a lion, a hyena, and a fox went hunting together."
+      },
+      "keyframe_prompt": "Wide establishing shot across golden-hour Ethiopian savanna grasslands with acacia silhouettes: a massive male African lion walking proudly in the lead, a spotted hyena prowling to his left, and a slender russet fox trotting alertly on his right, kicking up warm amber dust.",
+      "motion_prompt": "The three animals stride steadily through tall golden grass; dust motes drift in warm sunlight.",
+      "camera_move": "pan_right",
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": [],
+      "seed": 3001
+    },
+    {
+      "id": "shot_02",
+      "duration_seconds": 8,
+      "characters": [
+        "lion",
+        "hyena",
+        "fox"
+      ],
+      "reason": "Show the prize of the hunt: a fat gazelle, a bushbuck, and a small hare.",
+      "narration": {
+        "text": "ቀኑ ሲያልቅም፤ አንድ ወፍራም ሚዳቋ፣ አንድ አጋዘን እና አንድ ትንሽ ጥንቸል ያዙ።",
+        "lang": "am",
+        "source_en": "By the end of the day, they caught a fat gazelle, a bushbuck, and a small hare.",
+        "subtitle_en": "By the end of the day, they caught a fat gazelle, a bushbuck, and a small hare."
+      },
+      "keyframe_prompt": "Late sunset light over a rocky savanna clearing: the lion, hyena, and fox stand gathered around three neatly laid-out game prizes on the dry earth — a large fat gazelle, a medium spiral-horned bushbuck, and a small brown hare, deep orange twilight sky behind acacia trees.",
+      "motion_prompt": "Slow pull out revealing the three hunters gathered over the three prizes in warm dusk light.",
+      "camera_move": "pull_out",
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": [],
+      "seed": 3002
+    },
+    {
+      "id": "shot_03",
+      "duration_seconds": 7,
+      "characters": [
+        "lion",
+        "hyena"
+      ],
+      "reason": "Set up the test: the lion turns to the hyena and asks how to divide the meat.",
+      "narration": {
+        "text": "አንበሳው ወደ ጅቡ ዞሮም፣ \"ይህንን ስጋ እንዴት እንከፋፍለው?\" ሲል ጠየቀው።",
+        "lang": "am",
+        "source_en": "The lion looked at the hyena and asked, \"How shall we divide this meat?\"",
+        "subtitle_en": "The lion looked at the hyena and asked, \"How shall we divide this meat?\""
+      },
+      "keyframe_prompt": "Dramatic medium shot at dusk: the massive lion turns his heavy maned head squarely toward the spotted hyena with piercing amber eyes and a low expectant gaze; the hyena stands opposite him in the warm twilight shadows.",
+      "motion_prompt": "Slow push in toward the lion's intense amber gaze fixed on the hyena.",
+      "camera_move": "push_in",
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": [],
+      "seed": 3003
+    },
+    {
+      "id": "shot_04",
+      "duration_seconds": 11,
+      "characters": [
+        "hyena",
+        "lion",
+        "fox"
+      ],
+      "reason": "The hyena naively proposes an equal division among the three.",
+      "narration": {
+        "text": "ጅቡም ፍትሃዊነትን ብቻ በማሰብ፣ \"ቀላል ነው ንጉሴ፤ አንተ ሚዳቋውን ውሰድ፣ እኔ አጋዘኑን እወስዳለሁ፣ ቀበሮው ደግሞ ጥንቸሏን ይውሰድ\" ሲል መለሰ።",
+        "lang": "am",
+        "source_en": "The hyena, thinking only of fairness, replied, \"It is simple, my king. You take the gazelle, I will take the bushbuck, and the fox will take the hare.\"",
+        "subtitle_en": "The hyena, thinking only of fairness, replied, \"It is simple, my king. You take the gazelle, I will take the bushbuck, and the fox will take the hare.\""
+      },
+      "keyframe_prompt": "Medium shot in warm sunset glow: the spotted hyena lifts one paw confidently, gesturing toward the gazelle, bushbuck, and hare as if dividing them equally; the lion watches motionless in dark silhouette on one side while the fox watches cautiously from the shadows.",
+      "motion_prompt": "Camera pans gently left across the hyena gesturing earnestly toward the catch.",
+      "camera_move": "pan_left",
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": [],
+      "seed": 3004
+    },
+    {
+      "id": "shot_05",
+      "duration_seconds": 8,
+      "characters": [
+        "lion",
+        "hyena"
+      ],
+      "reason": "The violent turn: the enraged lion strikes the hyena down.",
+      "narration": {
+        "text": "እኩል ድርሻ ለመውሰድ በመድፈሩ የተበሳጨው አንበሳ፣ መዳፉን በመወርወር ጅቡን መታውና ጣለው።",
+        "lang": "am",
+        "source_en": "Enraged by the hyena’s boldness in claiming an equal share, the lion struck the hyena down with a single blow of his paw.",
+        "subtitle_en": "Enraged by the hyena’s boldness in claiming an equal share, the lion struck the hyena down with a single blow of his paw."
+      },
+      "keyframe_prompt": "Dynamic dramatic action shot in dusty golden twilight: the enraged lion rears forward with bared teeth and swings his massive heavy paw, knocking the startled spotted hyena onto the dry savanna ground amid a burst of kicked-up dust.",
+      "motion_prompt": "Sudden urgent push in as dust flies around the lion's strike and the falling hyena.",
+      "camera_move": "push_in",
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": [],
+      "seed": 3005
+    },
+    {
+      "id": "shot_06",
+      "duration_seconds": 8,
+      "characters": [
+        "lion",
+        "fox"
+      ],
+      "reason": "Tension shifts to the fox as the lion asks the same question.",
+      "narration": {
+        "text": "ከዚያም አንበሳው ወደ ቀበሮው ዞሮ፣ \"እንግዲህ ቀበሮ፣ ስጋውን እንዴት ብንከፋፍለው ይሻላል?\" ሲል ጠየቀው።",
+        "lang": "am",
+        "source_en": "Then, the lion turned to the fox and asked, \"Now, fox, how do you think we should divide the meat?\"",
+        "subtitle_en": "Then, the lion turned to the fox and asked, \"Now, fox, how do you think we should divide the meat?\""
+      },
+      "keyframe_prompt": "Tense medium two-shot in deepening dusk light: the towering lion turns his heavy dark mane and fierce golden eyes toward the small slender russet fox, who stands alert and still in front of the fallen hyena blurred in the background.",
+      "motion_prompt": "Slow pan right from the imposing lion across to the watchful fox.",
+      "camera_move": "pan_right",
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": [],
+      "seed": 3006
+    },
+    {
+      "id": "shot_07",
+      "duration_seconds": 11,
+      "characters": [
+        "fox",
+        "lion"
+      ],
+      "reason": "The clever fox bows low and gives everything to the lion.",
+      "narration": {
+        "text": "ብልሁ ቀበሮም ዝቅ ብሎ በመስገድ፣ \"ኦ ታላቅ ንጉስ! ክፍፍሉማ ግልጽ ነው፤ ሚዳቋውን ለቁርስ፣ አጋዘኑን ለምሳ፣ ጥንቸሏን ደግሞ ለእራት ትበላዋለህ\" አለ።",
+        "lang": "am",
+        "source_en": "The clever fox bowed low and said, \"Oh mighty king, the division is clear. You will eat the gazelle for your breakfast, the bushbuck for your lunch, and the hare for your dinner.\"",
+        "subtitle_en": "The clever fox bowed low and said, \"Oh mighty king, the division is clear. You will eat the gazelle for your breakfast, the bushbuck for your lunch, and the hare for your dinner.\""
+      },
+      "keyframe_prompt": "Low-angle cinematic shot: the clever russet fox bows deeply on his front paws with ears flattened in humble deference before the towering lion, gesturing respectfully toward all three prizes — the gazelle, bushbuck, and hare.",
+      "motion_prompt": "Slow push in on the bowing fox showing clever deference beneath the lion's shadow.",
+      "camera_move": "push_in",
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": [],
+      "seed": 3007
+    },
+    {
+      "id": "shot_08",
+      "duration_seconds": 8,
+      "characters": [
+        "lion",
+        "fox"
+      ],
+      "reason": "The flattered lion smiles and asks where the fox learned such wisdom.",
+      "narration": {
+        "text": "በመልሱ የተደሰተው አንበሳ ፈገግ አለና፣ \"ይህን የመሰለ ታላቅ ጥበብ ከየት ተማርከው፣ ትንሽ ቀበሮ?\" ሲል ጠየቀው።",
+        "lang": "am",
+        "source_en": "Pleased with the answer, the lion smiled and asked, \"Where did you learn such great wisdom, little fox?\"",
+        "subtitle_en": "Pleased with the answer, the lion smiled and asked, \"Where did you learn such great wisdom, little fox?\""
+      },
+      "keyframe_prompt": "Warm close-up shot of the lion in rich golden evening light, his fierce expression softened into a proud, pleased half-smile as he looks warmly down at the small russet fox sitting attentively beside him.",
+      "motion_prompt": "Gentle push in on the proud, pleased lion looking down at the small fox.",
+      "camera_move": "push_in",
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": [],
+      "seed": 3008
+    },
+    {
+      "id": "shot_09",
+      "duration_seconds": 9,
+      "characters": [
+        "fox",
+        "hyena",
+        "lion"
+      ],
+      "reason": "The punchline: the fox glances at the fallen hyena and reveals the source of his wisdom.",
+      "narration": {
+        "text": "ቀበሮውም ወድቆ ወደነበረው ጅብ እያየ፣ \"ከዚያ በዚያ በኩል ከተኛው ከጓደኛዬ ዕጣ ፈንታ ተማርኩት\" ሲል መለሰ።",
+        "lang": "am",
+        "source_en": "The fox glanced at the fallen hyena and replied, \"I learned it from the fate of my friend lying right there.\"",
+        "subtitle_en": "The fox glanced at the fallen hyena and replied, \"I learned it from the fate of my friend lying right there.\""
+      },
+      "keyframe_prompt": "Closing wide-medium shot in deep amber twilight: the clever fox sits calmly in the foreground glancing sideways with knowing dark eyes toward the bruised spotted hyena lying defeated in the dust nearby, while the satisfied lion lounges beside the feast behind them.",
+      "motion_prompt": "Slow pull out holding on the fox glancing toward the fallen hyena as twilight settles.",
+      "camera_move": "pull_out",
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": [],
+      "seed": 3009
+    }
+  ],
+  "end_card": {
+    "duration_seconds": 3,
+    "text": "Made with AI"
+  },
+  "planned_duration_seconds": 79,
+  "production_notes": [
+    "Adapted from the traditional Ethiopian fable of the Lion, the Hyena, and the Fox ('The Lion's Share').",
+    "All times are planned; real timing comes from the measured Amharic narration.",
+    "On-screen text (English subtitles and end card) is drawn in the edit, never generated inside an image.",
+    "Portrait (9:16) and landscape (16:9) keyframes are composed for each aspect ratio."
+  ]
+}
